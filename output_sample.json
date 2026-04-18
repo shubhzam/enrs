@@ -1,0 +1,23 @@
+{
+  "recipe_id": "0a0145f9d3",
+  "image_embedding": {
+    "dimension": 1024,
+    "vector_preview": [0.0312, -0.0187, 0.0423, -0.0291, 0.0178, "...1019 more values..."],
+    "description": "1024-dimensional L2-normalized embedding from ResNet50 + MLP vision encoder"
+  },
+  "recipe_embedding": {
+    "dimension": 1024,
+    "vector_preview": [0.0289, -0.0341, 0.0198, -0.0156, 0.0412, "...1019 more values..."],
+    "description": "1024-dimensional L2-normalized embedding from LSTM ingredient + instruction encoders"
+  },
+  "cosine_similarity": 0.847,
+  "retrieval_rank": 23,
+  "model_info": {
+    "architecture": "im2recipe trijoint embedding",
+    "image_encoder": "ResNet50 pretrained ImageNet",
+    "recipe_encoder": "LSTM with Word2Vec ingredient embeddings",
+    "embedding_dim": 1024,
+    "training_epochs_completed": 30,
+    "best_val_medR": 500.5
+  }
+}

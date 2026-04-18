@@ -1,0 +1,34 @@
+{
+  "run_name": "im2recipe-baseline",
+  "data": {
+    "img_path": "/data/images/",
+    "data_path": "/data/",
+    "ingrW2V": "/data/text/vocab.bin",
+    "workers": 4
+  },
+  "model": {
+    "embDim": 1024,
+    "nRNNs": 1,
+    "srnnDim": 1024,
+    "irnnDim": 300,
+    "imfeatDim": 2048,
+    "preModel": "resNet50",
+    "numClasses": 1048
+  },
+  "training": {
+    "batch_size": 64,
+    "lr": 0.001,
+    "epochs": 30,
+    "valfreq": 5,
+    "patience": 1,
+    "cos_weight": 0.98,
+    "cls_weight": 0.01,
+    "semantic_reg": true,
+    "freeVision": false,
+    "freeRecipe": true
+  },
+  "mlflow": {
+    "experiment": "im2recipe",
+    "tracking_uri": "http://129.114.108.202:8000/"
+  }
+}

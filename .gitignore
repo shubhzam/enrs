@@ -1,0 +1,8 @@
+# Ignore video files
+*.mov
+
+# Ignore pdf files
+*.pdf
+
+# Ignore image files
+*.png
